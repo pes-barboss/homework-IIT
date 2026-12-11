@@ -56,3 +56,18 @@ $ git init -b main
 Initialized empty Git repository in C:/Users/dhheg/Desktop/laba/homework-IIT/.git/
 ```
 
+
+```text
+$ git commit -m "Создать отчёт"
+[main (root-commit) a9b468c] Создать отчёт
+ 1 file changed, 58 insertions(+)
+ create mode 100644 report_lab7.md
+```
+
+
+```text
+$ git switch -c report-steps
+Switched to a new branch 'report-steps'
+```
+
+В ветке `report-steps` добавлено описание создания начальной версии. Команда `git add report_lab7.md` подготовила изменённый файл к фиксации.
